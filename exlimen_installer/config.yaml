@@ -1,0 +1,22 @@
+name: EXLIMEN Installer
+version: '0.1.1'
+slug: exlimen_installer
+description: Install and recover EXLIMEN Branding (test release)
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: manual
+init: false
+ingress: true
+ingress_port: 8099
+panel_admin: true
+panel_title: EXLIMEN Installer
+panel_icon: mdi:package-variant-closed
+map:
+  - type: homeassistant_config
+    read_only: false
+options:
+  installer_password: ''
+schema:
+  installer_password: password

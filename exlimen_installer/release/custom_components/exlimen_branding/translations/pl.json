@@ -1,0 +1,16 @@
+{
+  "title": "EXLIMEN Branding",
+  "config": {
+    "step": {
+      "user": {
+        "title": "EXLIMEN Branding",
+        "description": "Dodaj niezalezna integracje. Jesli aktualizujesz z 0.7, zaimportuj kopie lokalna w panelu."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Integracja jest juz skonfigurowana.",
+      "legacy_active": "Wylacz stara integracje custom_branding i zrestartuj HA.",
+      "invalid_settings": "Nieprawidłowe ustawienia importu. Sprawdź kolory HEX, adresy grafik i typy danych."
+    }
+  }
+}

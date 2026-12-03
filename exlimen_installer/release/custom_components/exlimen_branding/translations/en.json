@@ -1,0 +1,16 @@
+{
+  "title": "EXLIMEN Branding",
+  "config": {
+    "step": {
+      "user": {
+        "title": "EXLIMEN Branding",
+        "description": "Add the independent integration. For migration from 0.7, import a local backup in the panel."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Integration already configured.",
+      "legacy_active": "Disable legacy custom_branding and restart HA.",
+      "invalid_settings": "Invalid import settings. Check HEX colors, local image URLs and data types."
+    }
+  }
+}
